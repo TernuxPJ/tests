@@ -30,7 +30,6 @@ adguard.com
 adl.org
 admatic.de
 adorocinema.com
-afdb.org
 afribaba.com
 ageverif.com
 ahajournals.org
@@ -46,8 +45,8 @@ allaboutcookies.org
 allgabar.com
 allnewyonoapps.com
 allocine.fr
-allrecipes.com
 almalinux.org
+alternativeto.net
 american.edu
 americansongwriter.com
 ametsoc.org
@@ -74,6 +73,7 @@ apuestasroyal.com
 aqara.com
 arabnews.com
 arbnaar.com
+archiveofourown.org
 arionplay.com
 artlist.io
 ascopubs.org
@@ -95,8 +95,8 @@ avvo.com
 aweber.com
 axept.io
 ayhal.com
+azerion.com
 azureserv.com
-backblaze.com
 balena-cloud.com
 bamboohr.com
 bambulab.com
@@ -106,6 +106,7 @@ bbb.org
 bblaa.com
 bblmw.com
 beehiiv.com
+behindthevoiceactors.com
 benzinga.com
 berliner-zeitung.de
 bestwestern.com
@@ -120,7 +121,6 @@ blastapi.io
 blismedia.com
 blm.gov
 blockifyapp.com
-blogfa.com
 bloomreach.com
 bluevideos.net
 bnr.nl
@@ -173,7 +173,7 @@ chess.com
 chime.com
 chinatimes.com
 chordify.net
-christianpost.com
+ciceksepeti.com
 cimri.com
 civitai.com
 clarin.com
@@ -204,7 +204,6 @@ complianz.io
 computerhistory.org
 conectiva.io
 conforama.fr
-connecteam.com
 consentmo.com
 contextotucuman.com
 cookieadmin.net
@@ -212,7 +211,6 @@ cookiedatabase.org
 cookieyes.com
 coolrom.com
 core.ac.uk
-cpx-research.com
 creativefabrica.com
 creativemarket.com
 cronolog.org
@@ -234,7 +232,7 @@ darkero.com
 darkreading.com
 datacenterdynamics.com
 dataimpulse.com
-dataimpulse.net
+ddd-smart.net
 decathlon.de
 decathlon.fr
 decodo.com
@@ -246,6 +244,7 @@ deltaork.com
 demonicscans.org
 demonii.com
 depop.com
+deporvillage.com
 designboom.com
 designrush.com
 desikamababa.com
@@ -287,6 +286,7 @@ eliysites.com
 elmaz.com
 elvebredd.com
 emojidb.org
+empik.com
 encyclopedia.com
 eneba.com
 enloteria.com
@@ -298,7 +298,6 @@ epoq.de
 erotikchat4free.org
 escavador.com
 eskimi.com
-espacenet.com
 espacioapk.com
 etherscan.io
 etymonline.com
@@ -339,7 +338,6 @@ forecast7.com
 foreignpolicy.com
 forscprts.com
 fortnitetracker.com
-forvo.com
 foundationapi.com
 fragrantica.com
 frameo.net
@@ -381,6 +379,8 @@ globalsecurity.org
 go-manga.com
 godotengine.org
 gogoroyal.com
+golzu.com
+gopuff.com
 goseries4k.com
 gravitational.io
 greasyfork.org
@@ -394,6 +394,7 @@ gurufocus.com
 guzelhosting.com
 haberler.com
 hai8g.com
+hamariweb.com
 handle.net
 harley-davidson.com
 hathitrust.org
@@ -422,7 +423,6 @@ humblebundle.com
 hwg.org
 hxhani.com
 hypixel.net
-iacr.org
 iamwebbing.com
 icanhazip.com
 ico.org.uk
@@ -497,6 +497,7 @@ kick.com
 kingmods.net
 kingofshojo.com
 kingston.com
+kit.com
 kkstories.com
 klickpin.com
 knaben.org
@@ -574,7 +575,6 @@ mawartotobar.com
 mawartotobukti.com
 maxmind.com
 mayips.com
-maynoe.com
 mediafire.com
 medrxiv.org
 medscape.com
@@ -594,6 +594,7 @@ miraheze.org
 mixcloud.com
 mm-cg.com
 mmcdn.com
+mobiledokan.com
 mobileiron.com
 mobiri.se
 mobizil.com
@@ -601,7 +602,9 @@ moddb.com
 modrinth.com
 modsecurity.org
 moma.org
+mondialrelay.fr
 monetixads.com
+moneysavingexpert.com
 moneysupermarket.com
 monsnode.com
 mordorintelligence.com
@@ -620,6 +623,7 @@ mydesi2.net
 myfigurecollection.net
 myfitnesspal.com
 myinstants.com
+myiq.com
 myminifactory.com
 mynewsdesk.com
 mystnodes.com
@@ -635,6 +639,7 @@ neilpatel.com
 neowin.net
 netshort.com
 networksolutions.com
+neurology.org
 newindianexpress.com
 newsinformi.com
 newspapers.com
@@ -676,6 +681,7 @@ opensea.io
 opensubtitles.org
 otieu.com
 ourworldindata.org
+outlookindia.com
 ovid.com
 oxylabs.io
 packtpub.com
@@ -686,6 +692,7 @@ pakwheels.com
 parents.com
 partsgeek.com
 partsouq.com
+pastemagazine.com
 paytm.com
 pcmag.com
 pcpartpicker.com
@@ -713,6 +720,7 @@ plusoneads.com
 pmi.org
 pnas.org
 pngtree.com
+poco.de
 poe.com
 poki.com
 politico.eu
@@ -727,6 +735,7 @@ programiz.com
 prokerala.com
 prometheus.io
 proz.com
+prusa3d.com
 psychologicalscience.org
 publicationethics.org
 publicnode.com
@@ -745,6 +754,7 @@ rabanfire.com
 racingzone.fr
 radiopaedia.org
 rainn.org
+raj-darbar.com
 rajabandotstar3.com
 rapporteur.com
 raptivecdn.com
@@ -760,7 +770,6 @@ readwrite.com
 reallyfreegeoip.org
 realsimple.com
 redbubble.com
-report-uri.com
 researchgate.net
 researchsquare.com
 resume.com
@@ -769,6 +778,7 @@ rfc-editor.org
 rhs.org.uk
 ricardo.ch
 riyasewana.com
+rokomari.com
 romanticgolpo.com
 romsfun.com
 romsgames.net
@@ -810,6 +820,7 @@ sindonews.com
 siteorigin.com
 skechers.com
 skeepers.io
+skillshare.com
 sklum.com
 skyvegas.com
 slidesgo.com
@@ -828,7 +839,6 @@ spanishdict.com
 speedostream1.com
 speedrun.com
 spicymms.com
-spigotmc.org
 sportsmans.com
 spring.io
 ssstik.io
@@ -854,6 +864,7 @@ surrit.com
 syosetu.org
 takealot.com
 takeaway.com
+talabat.com
 tameteo.com
 tamilkamaveri2.com
 tandfonline.com
@@ -904,7 +915,6 @@ timeanddate.com
 timesofisrael.com
 timewall.io
 timotxt.com
-tlauncher.org
 todorelatos.com
 toongod.org
 toonkor3.org
@@ -917,9 +927,11 @@ transcend-cdn.com
 translatewiki.net
 transmissionbt.com
 travelandleisure.com
+travelmyth.com
 treehugger.com
 tribuna.com
 trueanthem.com
+truecaller.com
 truepeoplesearch.com
 trustwallet.com
 truthout.org
@@ -967,19 +979,17 @@ vizio.com
 vogueplay.com
 voipbuster.com
 voipstunt.com
-voterdirectory.com
 vpweb.com
 vvidonline.com
 wajibati.net
 wajibatis.com
 walletconnect.org
 webdramaturkey2.com
-webopedia.com
-webshopapp.com
 webstaurantstore.com
 weebcentral.com
 weglot.com
 wego.com
+wehkamp.nl
 wemod.com
 wendys.com
 whatismyip.com
@@ -1016,7 +1026,6 @@ ysscores.com
 yupmanga.com
 yzwtz.com
 zaiim.com
-zerodha.com
 ziprecruiter.com
 zmaal.net
 zmero.com
